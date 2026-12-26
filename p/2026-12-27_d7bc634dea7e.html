@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>每日美股语音简报（2026-12-27）</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --soft: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111a2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #24324a;
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --soft: #172554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 18px 14px 36px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      margin-bottom: 16px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 6px;
+      line-height: 1.35;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .play-btn {
+      width: 100%;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .play-btn:active { background: var(--primary-hover); }
+    audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .dl {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    .script-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .script p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .hint {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">US &amp; CROSS-MARKET AUDIO BRIEFING · 07:00 JST</div>
+      <h1>每日美股语音简报（2026-12-27）</h1>
+      <div class="meta">美股休市 · 周末/假日版 · 约 9 分钟 · 中文主播</div>
+
+      <button id="toggle-btn" class="play-btn" type="button">▶ 点击立即播放</button>
+      <audio id="player" controls preload="metadata" src="../audio/2026-12-27_d7bc634dea7e.mp3"></audio>
+
+      <div class="controls-row">
+        <div class="group">
+          <button class="pill" type="button" onclick="skip(-15)">⏪ -15秒</button>
+          <button class="pill" type="button" onclick="skip(15)">+15秒 ⏩</button>
+        </div>
+        <div class="group" id="speed-group">
+          <button class="pill" type="button" data-rate="0.85">0.85x</button>
+          <button class="pill" type="button" data-rate="1">1.0x</button>
+          <button class="pill" type="button" data-rate="1.25">1.25x</button>
+          <button class="pill" type="button" data-rate="1.5">1.5x</button>
+          <button class="pill" type="button" data-rate="1.75">1.75x</button>
+        </div>
+      </div>
+
+      <a class="dl" href="../audio/2026-12-27_d7bc634dea7e.mp3" download="每日美股语音简报_2026-12-27.mp3">下载 MP3 音频文件 ↗</a>
+    </div>
+
+    <div class="card script">
+      <div class="script-title">完整播报文稿</div>
+      <p>早上好，今天是2026年12月27日，为您播报美股与跨市场语音简报。</p>
+      <p>今天美股休市，大盘沿用上一交易日收盘数据，下面直接重点聊消息面。</p>
+      <p>下面进入今天最核心的分类情报与逐条影响。</p>
+      <p>首先看美股大盘与科技股。</p>
+      <p>第一条，多家中国企业反制Anthropic：声湃，蚂蚁inclusionAI，原点星辉接连出手，限制Claude爬取或使用相关资源。近日，围绕美国人工智能公司Anthropic旗下Claude的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃，WavPub，蚂蚁集团旗下AI团队inclusionAI，以及国内AI企业原点星辉，S。可能影响：直接关联涉事公司基本面与行业竞争格局；需结合后续财报，订单或监管进展判断是否从短期消息演变为中期盈利预期变化。</p>
+      <p>第二条，黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元。来源：财新，点击下方链接查看完整报道。可能影响：直接给涉事支付或平台企业带来声誉受损与潜在监管罚款压力，同时强化企业级网络安全预算刚性，情绪面利好美股网安板块，如 CrowdStrike，Palo Alto，；需跟踪事件是否引发客户流失或合规追责升级。</p>
+      <p>接着看关键人物发言与热点花边。</p>
+      <p>第一条，伊朗议长：美国已无力实现军事目标。伊朗议会议长卡利巴夫近日在接受采访时指出，如果美国能够通过军事手段解决问题，早就会毫不犹豫地再次发动战争。他称，美国目前没有发动全面军事战争，并非出于善意，而是因为其已无力通过军事手段实现预定目标。美国总统特朗普12月22日在会。可能影响：核心通过政策与监管预期变化影响相关行业风险偏好，美元与美债波动；短期易放大盘中情绪，中期需验证口头表态是否进入实质立法或行政令阶段。</p>
+      <p>第二条，美方加码对古施压 沃尔兹称古巴政权根基不稳。美国候任白宫新闻秘书沃尔兹称古巴政权根基不稳，处境孤立。美国正在该地区增派军力，部分共和党议员警告不要对古巴发动袭击。特朗普称其政府将在未来数周研判是否需要对古巴采取军事行动。在持续一年加码对古巴经济压力之后，特朗普及其高层官员。可能影响：直接抬升原油与 LNG 航运保险费及供应中断风险溢价，短线利好布伦特/W T I 油价，油运与上游能源股，并可能通过通胀预期间接推高美债收益率；若未造成实质断航，需警惕脉冲上涨后的回吐风险。</p>
+      <p>再看原油与能源。</p>
+      <p>第一条，福建首座超大容积LNG储罐气压顶升作业完成。记者从中核集团获悉，12月26日，国内单罐容量最大的液化天然气，LNG，储罐之一，福建省首座27万立方米超大容积LNG储罐——福建LNG接收站7号储罐气压顶升作业圆满完成。 福建LNG接收站位于莆田秀屿港区，是福建推进生态省建设。可能影响：可能影响油气供需预期，能源股情绪及航运成本；需持续观察实质产量与运输数据验证。</p>
+      <p>第二条，乌克兰总统召开了一次协调会议。乌克兰总统泽连斯基：召开了一次协调会议，讨论在俄罗斯发动袭击后，乌克兰各地区的情况。 停火期刚结束不到一小时，新一轮袭击便随之而来。从昨天到今天上午，俄方动用了11枚弹道导弹和数十架喷气式无人机。他们的攻击目标再次指向能源设施。可能影响：直接抬升原油与 LNG 航运保险费及供应中断风险溢价，短线利好布伦特/W T I 油价，油运与上游能源股，并可能通过通胀预期间接推高美债收益率；若未造成实质断航，需警惕脉冲上涨后的回吐风险。</p>
+      <p>然后看宏观、利率与外汇。</p>
+      <p>第一条，防卫预算激增 日本扩军路线愈加清晰。日本政府25日在内阁会议上通过2027财年，2027年4月至2028年3月，预算案，其中防卫预算超过13万亿日元，约合5400亿元人民币，连续第15年创新高。分析人士指出，新财年防卫预算中的诸多项目与新版“安保三文件”中的内容相。可能影响：反映美元流动性与中美/美日利差预期变化，直接影响中概股，新兴市场资金流向及跨国企业汇兑损益；小幅日内波动多属常规震荡，方向确认仍取决于美债收益率与美元趋势。</p>
+      <p>第二条，日本同意多承担超50%驻日美军经费。据日本方面消息，日本外务大臣茂木敏充12月25日表示，已与美国政府就2027财年起驻日美军驻留经费分摊事宜达成一致，日本方面负担的费用从2026财年的1.055万亿日元提高至1.66万亿日元，约合人民币685亿元，作为向美国政府。可能影响与上一条相近，继续跟踪该主线的市场定价变化。</p>
+      <p>最后看其他跨资产与地缘。</p>
+      <p>第一条，乌克兰总统泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。乌克兰总统泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。 俄方正囤积导弹，意图在今年最后几天发动攻势。 我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与其中，支持外交努力并防止局势升级。可能影响：直接抬升原油与 LNG 航运保险费及供应中断风险溢价，短线利好布伦特/W T I 油价，油运与上游能源股，并可能通过通胀预期间接推高美债收益率；若未造成实质断航，需警惕脉冲上涨后的回吐风险。</p>
+      <p>第二条，以军：被绑至加沙的以军士兵死于己方空袭。以色列国防军24日正式告知一名以军士兵的家人，这名士兵2023年10月7日被绑架至巴勒斯坦加沙地带，两天后在以军对加沙地带北部的空袭中死亡。以军方接受这一调查结果，称这是一起悲剧。可能影响：牵动全球风险偏好与避险溢价：战事升级短线利好黄金，原油与美股军工并压制风险资产，外交缓和信号则可能触发避险溢价回吐；核心看是否外溢至能源通道或重大制裁。</p>
+      <p>最后简要提醒日历，接下来重点留意周五（1/1）美股休市：元旦，全天休市。</p>
+      <p>以上就是今天的全部核心简报，内容仅供参考，不构成投资建议，祝您今天顺利！</p>
+    </div>
+
+    <div class="hint">支持手机锁屏后台收听 · 本页面不向搜索引擎开放索引</div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("player");
+    const toggleBtn = document.getElementById("toggle-btn");
+    const speedBtns = Array.from(document.querySelectorAll("#speed-group .pill"));
+    const RATE_KEY = "us_briefing_playback_rate";
+
+    function syncButton() {
+      toggleBtn.textContent = audio.paused ? "▶ 点击继续播放" : "⏸ 暂停播放";
+    }
+
+    function applyRate(rate) {
+      const num = parseFloat(rate) || 1;
+      audio.playbackRate = num;
+      speedBtns.forEach(btn => {
+        btn.classList.toggle("active", parseFloat(btn.dataset.rate) === num);
+      });
+      try { localStorage.setItem(RATE_KEY, String(num)); } catch (_) {}
+    }
+
+    function skip(delta) {
+      const next = Math.max(0, (audio.currentTime || 0) + delta);
+      audio.currentTime = isFinite(audio.duration) ? Math.min(audio.duration, next) : next;
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    });
+    audio.addEventListener("play", syncButton);
+    audio.addEventListener("pause", syncButton);
+    audio.addEventListener("ended", () => { toggleBtn.textContent = "↻ 重新播放"; });
+    speedBtns.forEach(btn => btn.addEventListener("click", () => applyRate(btn.dataset.rate)));
+
+    let savedRate = "1";
+    try { savedRate = localStorage.getItem(RATE_KEY) || "1"; } catch (_) {}
+    applyRate(savedRate);
+
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: "每日美股语音简报（2026-12-27）",
+          artist: "美股与跨市场情报",
+          album: "07:00 JST 每日早报"
+        });
+        navigator.mediaSession.setActionHandler("play", () => audio.play());
+        navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+        navigator.mediaSession.setActionHandler("seekbackward", () => skip(-15));
+        navigator.mediaSession.setActionHandler("seekforward", () => skip(15));
+      } catch (_) {}
+    }
+  </script>
+</body>
+</html>
