@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>每日美股语音简报（2026-12-28）</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --soft: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111a2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #24324a;
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --soft: #172554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 18px 14px 36px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      margin-bottom: 16px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 6px;
+      line-height: 1.35;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .play-btn {
+      width: 100%;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .play-btn:active { background: var(--primary-hover); }
+    audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .dl {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    .script-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .script p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .hint {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">US &amp; CROSS-MARKET AUDIO BRIEFING · 07:00 JST</div>
+      <h1>每日美股语音简报（2026-12-28）</h1>
+      <div class="meta">美股休市 · 周末/假日版 · 约 4 分钟 · 中文主播</div>
+
+      <button id="toggle-btn" class="play-btn" type="button">▶ 点击立即播放</button>
+      <audio id="player" controls preload="metadata" src="../audio/2026-12-28_3e10d6a98f50.mp3"></audio>
+
+      <div class="controls-row">
+        <div class="group">
+          <button class="pill" type="button" onclick="skip(-15)">⏪ -15秒</button>
+          <button class="pill" type="button" onclick="skip(15)">+15秒 ⏩</button>
+        </div>
+        <div class="group" id="speed-group">
+          <button class="pill" type="button" data-rate="0.85">0.85x</button>
+          <button class="pill" type="button" data-rate="1">1.0x</button>
+          <button class="pill" type="button" data-rate="1.25">1.25x</button>
+          <button class="pill" type="button" data-rate="1.5">1.5x</button>
+          <button class="pill" type="button" data-rate="1.75">1.75x</button>
+        </div>
+      </div>
+
+      <a class="dl" href="../audio/2026-12-28_3e10d6a98f50.mp3" download="每日美股语音简报_2026-12-28.mp3">下载 MP3 音频文件 ↗</a>
+    </div>
+
+    <div class="card script">
+      <div class="script-title">完整播报文稿</div>
+      <p>早上好，今天是2026年12月28日，为您播报美股与跨市场语音简报。</p>
+      <p>今天美股休市，大盘沿用上一交易日收盘数据，下面直接重点聊消息面。</p>
+      <p>下面进入今天最核心的分类情报与逐条影响。</p>
+      <p>首先看美股大盘与科技股。</p>
+      <p>中信建投：AI攻击让防护需求骤升。中信建投研报指出，AI攻击使防护需求骤升，全球后量子密码迁移提速。微软将迁移目标提前至2027年底，AWS 90%公有端点支持PQC密钥交换，传统安全筑底与A。可能影响：该趋势将直接利好网络安全板块及具备后量子密码技术的软硬件厂商。随着各大云服务商提前推进PQC密钥交换，相关企业的网络安全订单和解决方案收入有望加速兑现，从。</p>
+      <p>接着看关键人物发言与热点花边。</p>
+      <p>美国总统特朗普：我不会签署《2026年出口管制现代化法案》。美国总统特朗普公开表示，他不会签署《2026年出口管制现代化法案》。他认为该立法对国家安全极为不利且十分危险，同时带有敌意，侮辱性并会损害美国农民的利益，但他。可能影响：该表态缓解了半导体及出口导向型跨国企业面临的进一步政策合规摩擦担忧。虽然法案程序继续推进，但总统不予签署的立场弱化了短期极端限制预期的定价，对相关科技股板。</p>
+      <p>再看原油与能源。</p>
+      <p>一油轮在霍尔木兹海峡遭不明抛射物击中。英国海上贸易行动办公室通报称，一艘油轮在经霍尔木兹海峡驶入波斯湾途中，在阿曼海塞卜东北约18海里处被不明抛射物击中。目前所有船员安全，无环境污染报告，相关部门。可能影响：中东关键航运通道地缘风险再度升温，直接对全球原油供应链安全和海上运输成本产生实质扰动。事件将推高市场对中东地缘冲突外溢的担忧，并在短期内对国际油价形成地缘。</p>
+      <p>然后看宏观、利率与外汇。</p>
+      <p>高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%。高盛最新报告指出，受人工智能数据中心爆发式需求推动，今年全球存储芯片价格暴涨约300%。预计到2028年芯片价格将周期性下跌，对通胀的影响也将减弱，但明年电脑。可能影响：存储芯片价格的大幅上涨将直接推高下游终端硬件制造商的生产成本，并向个人电脑及消费电子售价传导。这在短期内对相关硬件企业的毛利率构成一定挤压，中长期则需警惕。</p>
+      <p>最后看其他跨资产与地缘。</p>
+      <p>IEA下调明年全球石油供应过剩预期 地缘冲突持续扰动能源市场。国际能源署，IEA，下调了对明年全球石油供应过剩的预期，指出地缘政治冲突持续对全球能源市场产生扰动。与此同时，多方地缘摩擦加剧，使得国际原油市场的供需平衡预期。可能影响：供应过剩预期的下调改变了中长期原油市场的供需基本面边际，结合地缘政治的持续扰动，将削弱市场对油价系统性回落的锚定作用。短期内有利于稳定能源板块估值，并对大。</p>
+      <p>最后简要提醒日历，接下来重点留意周五（1/1）美股休市：元旦，全天休市。</p>
+      <p>以上就是今天的全部核心简报，内容仅供参考，不构成投资建议，祝您今天顺利！</p>
+    </div>
+
+    <div class="hint">支持手机锁屏后台收听 · 本页面不向搜索引擎开放索引</div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("player");
+    const toggleBtn = document.getElementById("toggle-btn");
+    const speedBtns = Array.from(document.querySelectorAll("#speed-group .pill"));
+    const RATE_KEY = "us_briefing_playback_rate";
+
+    function syncButton() {
+      toggleBtn.textContent = audio.paused ? "▶ 点击继续播放" : "⏸ 暂停播放";
+    }
+
+    function applyRate(rate) {
+      const num = parseFloat(rate) || 1;
+      audio.playbackRate = num;
+      speedBtns.forEach(btn => {
+        btn.classList.toggle("active", parseFloat(btn.dataset.rate) === num);
+      });
+      try { localStorage.setItem(RATE_KEY, String(num)); } catch (_) {}
+    }
+
+    function skip(delta) {
+      const next = Math.max(0, (audio.currentTime || 0) + delta);
+      audio.currentTime = isFinite(audio.duration) ? Math.min(audio.duration, next) : next;
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    });
+    audio.addEventListener("play", syncButton);
+    audio.addEventListener("pause", syncButton);
+    audio.addEventListener("ended", () => { toggleBtn.textContent = "↻ 重新播放"; });
+    speedBtns.forEach(btn => btn.addEventListener("click", () => applyRate(btn.dataset.rate)));
+
+    let savedRate = "1";
+    try { savedRate = localStorage.getItem(RATE_KEY) || "1"; } catch (_) {}
+    applyRate(savedRate);
+
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: "每日美股语音简报（2026-12-28）",
+          artist: "美股与跨市场情报",
+          album: "07:00 JST 每日早报"
+        });
+        navigator.mediaSession.setActionHandler("play", () => audio.play());
+        navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+        navigator.mediaSession.setActionHandler("seekbackward", () => skip(-15));
+        navigator.mediaSession.setActionHandler("seekforward", () => skip(15));
+      } catch (_) {}
+    }
+  </script>
+</body>
+</html>
