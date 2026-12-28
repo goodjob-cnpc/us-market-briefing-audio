@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>每日美股语音简报（2026-12-29）</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --soft: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111a2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #24324a;
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --soft: #172554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 18px 14px 36px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      margin-bottom: 16px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 6px;
+      line-height: 1.35;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .play-btn {
+      width: 100%;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .play-btn:active { background: var(--primary-hover); }
+    audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .dl {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    .script-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .script p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .hint {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">US &amp; CROSS-MARKET AUDIO BRIEFING · 07:00 JST</div>
+      <h1>每日美股语音简报（2026-12-29）</h1>
+      <div class="meta">交易日版 · 约 4 分 13 秒 · 中文主播</div>
+
+      <button id="toggle-btn" class="play-btn" type="button">▶ 点击立即播放</button>
+      <audio id="player" controls preload="metadata" src="../audio/2026-12-29_bbe86be57225.mp3"></audio>
+
+      <div class="controls-row">
+        <div class="group">
+          <button class="pill" type="button" onclick="skip(-15)">⏪ -15秒</button>
+          <button class="pill" type="button" onclick="skip(15)">+15秒 ⏩</button>
+        </div>
+        <div class="group" id="speed-group">
+          <button class="pill" type="button" data-rate="0.85">0.85x</button>
+          <button class="pill" type="button" data-rate="1">1.0x</button>
+          <button class="pill" type="button" data-rate="1.25">1.25x</button>
+          <button class="pill" type="button" data-rate="1.5">1.5x</button>
+          <button class="pill" type="button" data-rate="1.75">1.75x</button>
+        </div>
+      </div>
+
+      <a class="dl" href="../audio/2026-12-29_bbe86be57225.mp3" download="每日美股语音简报_2026-12-29.mp3">下载 MP3 音频文件 ↗</a>
+    </div>
+
+    <div class="card script">
+      <div class="script-title">完整播报文稿</div>
+      <p>早上好，今天是2026年12月29日，为您播报美股与跨市场语音简报。</p>
+      <p>行情方面简要带过，隔夜显著异动集中在：布伦特原油下跌百分之3.01，特斯拉下跌百分之1.95，十年期美债收益率报百分之5.04。</p>
+      <p>下面进入今天最核心的分类情报与逐条影响。</p>
+      <p>首先看美股大盘与科技股。</p>
+      <p>标普道琼斯指数公司将Axiom Solutions，Flex纳入标普500指数。标普道琼斯指数公司宣布最新调整，将Axiom Solutions和Flex纳入标普500指数，现有成分股安波福，Aptiv，将被移出。受此消息提振，Flex盘。可能影响：指数成分股的定期或临时调整将直接引发被动跟踪该指数的E T F 及公募基金进行权重再平衡调仓。被纳入的Flex等公司短期内将因被动资金净流入获得流动性溢价。</p>
+      <p>接着看关键人物发言与热点花边。</p>
+      <p>古巴国家主席迪亚斯-卡内尔坚决否认正与美方谈判并谴责美军袭击。古巴国家主席迪亚斯-卡内尔公开否认古巴在遭受袭击后寻求与美国对话的不实说法，并强烈谴责美国政府发动的军事袭击。他指出美方提供的所谓证据完全是无稽之谈，重申古巴。可能影响：拉美地区地缘政治冲突陡然升级，直接引发拉美资产价格波动及避险情绪向全球金融市场传导。若美古对抗进一步加剧并引发联合安理会等国际多边制裁或反制，将对区域内的。</p>
+      <p>再看原油与能源。</p>
+      <p>美国原油期货收跌约1.3%，布油跌破90美元关口。W T I 2月原油期货收跌1.29%至79.89美元/桶，布伦特原油期货收跌至90.15美元/桶。尽管霍尔木兹海峡地缘运输风险有所上升，但市场整体仍受供应过。可能影响：油价震荡走弱将直接缓解下游交通运输，化工及制造业板块的燃油成本压力，短期内对周期性板块及能源股的盈利预期形成边际压制。然而，中东及地缘航运通道的不确定性使。</p>
+      <p>然后看宏观、利率与外汇。</p>
+      <p>美军空袭古巴引发避险买盘，美元指数上涨且日元下挫逼近前低。受美国对古巴军事打击引发的地缘紧张局势驱动，投资者争相买入美元。ICE美元指数上涨0.33%报106.41点，美元兑日元走高0.5%报162.68，逼近7月前。可能影响：美元走强与日元大幅贬值将直接施压非美货币及新兴市场汇率，增加海外美元债务负担较重国家的偿债成本。如果日元汇率持续逼近干预红线，日本央行可能被迫入市干预，从。</p>
+      <p>最后看其他跨资产与地缘。</p>
+      <p>国际金价跌超1.2%测试3600美元关口，联合国安理会将召开紧急会议。现货黄金受获利盘与美元走强压制，纽约尾盘跌1.24%报3594.12美元/盎司，失守3600美元整数关口。同时，应中俄要求，联合国安理会将召开紧急会议讨论美国。可能影响：黄金价格在避险事件落地后出现回落，表明短期市场投机多头存在获利了结倾向，贵金属板块短期波动加剧。联合国安理会紧急会议的召开将成为未来地缘外交走向的重要风向。</p>
+      <p>最后简要提醒日历，接下来重点留意周五（1/1）美股休市：元旦，全天休市。</p>
+      <p>以上就是今天的全部核心简报，内容仅供参考，不构成投资建议，祝您今天顺利！</p>
+    </div>
+
+    <div class="hint">支持手机锁屏后台收听 · 本页面不向搜索引擎开放索引</div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("player");
+    const toggleBtn = document.getElementById("toggle-btn");
+    const speedBtns = Array.from(document.querySelectorAll("#speed-group .pill"));
+    const RATE_KEY = "us_briefing_playback_rate";
+
+    function syncButton() {
+      toggleBtn.textContent = audio.paused ? "▶ 点击继续播放" : "⏸ 暂停播放";
+    }
+
+    function applyRate(rate) {
+      const num = parseFloat(rate) || 1;
+      audio.playbackRate = num;
+      speedBtns.forEach(btn => {
+        btn.classList.toggle("active", parseFloat(btn.dataset.rate) === num);
+      });
+      try { localStorage.setItem(RATE_KEY, String(num)); } catch (_) {}
+    }
+
+    function skip(delta) {
+      const next = Math.max(0, (audio.currentTime || 0) + delta);
+      audio.currentTime = isFinite(audio.duration) ? Math.min(audio.duration, next) : next;
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    });
+    audio.addEventListener("play", syncButton);
+    audio.addEventListener("pause", syncButton);
+    audio.addEventListener("ended", () => { toggleBtn.textContent = "↻ 重新播放"; });
+    speedBtns.forEach(btn => btn.addEventListener("click", () => applyRate(btn.dataset.rate)));
+
+    let savedRate = "1";
+    try { savedRate = localStorage.getItem(RATE_KEY) || "1"; } catch (_) {}
+    applyRate(savedRate);
+
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: "每日美股语音简报（2026-12-29）",
+          artist: "美股与跨市场情报",
+          album: "07:00 JST 每日早报"
+        });
+        navigator.mediaSession.setActionHandler("play", () => audio.play());
+        navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+        navigator.mediaSession.setActionHandler("seekbackward", () => skip(-15));
+        navigator.mediaSession.setActionHandler("seekforward", () => skip(15));
+      } catch (_) {}
+    }
+  </script>
+</body>
+</html>
