@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>每日美股语音简报（2026-12-31）</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --soft: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111a2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #24324a;
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --soft: #172554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 18px 14px 36px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      margin-bottom: 16px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 6px;
+      line-height: 1.35;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .play-btn {
+      width: 100%;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .play-btn:active { background: var(--primary-hover); }
+    audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .dl {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    .script-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .script p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .hint {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">US &amp; CROSS-MARKET AUDIO BRIEFING · 07:00 JST</div>
+      <h1>每日美股语音简报（2026-12-31）</h1>
+      <div class="meta">交易日版 · 约 5 分 36 秒 · 中文主播</div>
+
+      <button id="toggle-btn" class="play-btn" type="button">▶ 点击立即播放</button>
+      <audio id="player" controls preload="metadata" src="../audio/2026-12-31_6f3c8cad249a.mp3"></audio>
+
+      <div class="controls-row">
+        <div class="group">
+          <button class="pill" type="button" onclick="skip(-15)">⏪ -15秒</button>
+          <button class="pill" type="button" onclick="skip(15)">+15秒 ⏩</button>
+        </div>
+        <div class="group" id="speed-group">
+          <button class="pill" type="button" data-rate="0.85">0.85x</button>
+          <button class="pill" type="button" data-rate="1">1.0x</button>
+          <button class="pill" type="button" data-rate="1.25">1.25x</button>
+          <button class="pill" type="button" data-rate="1.5">1.5x</button>
+          <button class="pill" type="button" data-rate="1.75">1.75x</button>
+        </div>
+      </div>
+
+      <a class="dl" href="../audio/2026-12-31_6f3c8cad249a.mp3" download="每日美股语音简报_2026-12-31.mp3">下载 MP3 音频文件 ↗</a>
+    </div>
+
+    <div class="card script">
+      <div class="script-title">完整播报文稿</div>
+      <p>早上好，今天是2026年12月31日，为您播报美股与跨市场语音简报。</p>
+      <p>行情方面简要带过，隔夜显著异动集中在：布伦特原油下跌百分之4.40，英伟达下跌百分之2.46，Meta下跌百分之2.34。</p>
+      <p>下面进入今天最核心的分类情报与逐条影响。</p>
+      <p>首先看美股大盘与科技股。</p>
+      <p>第一条，标普收跌超0.8%，半导体，小盘股，地区银行指数至多跌约1.8%。周三美股全线收跌，标普500指数收跌61.96点，跌幅0.84%，报7331.44点。道指与纳指分别录得0.98%和0.83%的跌幅，半导体，小盘股及地区银行。可能影响：指数整体回调将直接压制权益类资产的风险偏好，导致高估值科技股与半导体板块估值承压。短期内投资者避险情绪升温，中期基本面则需观察宏观利率路径与企业盈利兑现情。</p>
+      <p>第二条，微软AI主管：明年或现重大失控，2027医疗突破，类人型机器人的出货量将超过10万台。微软AI负责人苏莱曼预测明年将发生严重的AI失控事件，并敦促实验室和政府将安全置于首位。该警告出台之际，华盛顿正准备加强人工智能监管，科技界领军高管将于2月在。可能影响：监管趋严预期将推高头部科技企业的合规成本，直接波及AI研发投入与商业化落地节奏。短期内市场情绪可能因监管焦虑而受压，中期则会促使行业向安全可控方向分化，利。</p>
+      <p>接着看关键人物发言与热点花边。</p>
+      <p>第一条，普京与特朗普就乌克兰，古巴等问题进行电话交谈。俄罗斯总统助理乌沙科夫表示，普京与美国总统特朗普进行了40分钟的电话交谈。双方对在中国深圳举行的俄美双边会晤和中俄美三方会晤给予积极评价，认为其对国际关系稳定。可能影响：大国元首就地缘热点保持沟通有助于缓解部分极端冲突预期，直接影响大宗商品与避险资产的风险溢价。短期内有助于平复市场对地缘政治失控的焦虑情绪，中期则需观察具体。</p>
+      <p>第二条，注意，调查升级：特朗普召集伊朗议题会议，评估是否发动新一轮打击。特朗普预计于周三晚间在海湖庄园同国家安全团队召开伊朗相关议题会议，权衡未来数天是否重启针对伊朗的大规模军事作战行动，参会人员包括副总统万斯及多位内阁核心高官。可能影响：中东地缘军事冲突预期升级，直接推高能源供应中断的尾部风险，对原油价格形成潜在的支撑。短期内避险资金倾向于流入黄金与原油，中期则对全球供应链成本及高风险权益。</p>
+      <p>再看原油与能源。</p>
+      <p>油轮在阿美炼油厂遭袭后，胡塞武装确认袭击沙特四处目标。也门胡塞武装宣布袭击了沙特境内四处目标，包括两座港口，艾卜哈机场及利雅得发电站。此前英国海事机构报告一艘油轮在沙特阿美吉赞炼油厂遭不明弹药击中。可能影响：沙特关键能源基础设施遭袭直接威胁中东原油产能与出口通道的安全，推升原油溢价预期。短期内利好能源板块及相关油气标的，但若引发区域局势失控，将间接传导至全球运。</p>
+      <p>然后看宏观、利率与外汇。</p>
+      <p>美联储会议纪要：几乎所有人认为继续加息可能适宜，少数人谈及加息幅度超过25个基点的可能性。在12月F O M C 会议纪要中，几乎所有与会者认为在其基准展望下进一步加息可能是合适的，部分与会者因经济活动强劲及通胀粘性上调了利率路径展望。可能影响：美联储释放超出市场预期的鹰派信号，直接推升美债收益率与美元指数的短期定价。此举将收紧整体金融条件，通过提高无风险贴现率对高估值科技股和成长型资产估值构成中。</p>
+      <p>最后看其他跨资产与地缘。</p>
+      <p>周三纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。受美元指数走强及美联储鹰派会议纪要压制，现货黄金下跌0.66%收于3525.20美元/盎司，现货白银跌1.72%报40.48美元/盎司，COMEX铜则逆势上涨。可能影响：贵金属价格承压回落将直接降低黄金E T F 等资产的短期吸引力，资金流向阶段性偏向现金与美债。短期内贵金属波动加剧，中期走势仍受地缘政治避险需求与实际利率。</p>
+      <p>最后简要提醒日历，接下来重点留意周五（1/1）美股休市：元旦，全天休市。</p>
+      <p>以上就是今天的全部核心简报，内容仅供参考，不构成投资建议，祝您今天顺利！</p>
+    </div>
+
+    <div class="hint">支持手机锁屏后台收听 · 本页面不向搜索引擎开放索引</div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("player");
+    const toggleBtn = document.getElementById("toggle-btn");
+    const speedBtns = Array.from(document.querySelectorAll("#speed-group .pill"));
+    const RATE_KEY = "us_briefing_playback_rate";
+
+    function syncButton() {
+      toggleBtn.textContent = audio.paused ? "▶ 点击继续播放" : "⏸ 暂停播放";
+    }
+
+    function applyRate(rate) {
+      const num = parseFloat(rate) || 1;
+      audio.playbackRate = num;
+      speedBtns.forEach(btn => {
+        btn.classList.toggle("active", parseFloat(btn.dataset.rate) === num);
+      });
+      try { localStorage.setItem(RATE_KEY, String(num)); } catch (_) {}
+    }
+
+    function skip(delta) {
+      const next = Math.max(0, (audio.currentTime || 0) + delta);
+      audio.currentTime = isFinite(audio.duration) ? Math.min(audio.duration, next) : next;
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    });
+    audio.addEventListener("play", syncButton);
+    audio.addEventListener("pause", syncButton);
+    audio.addEventListener("ended", () => { toggleBtn.textContent = "↻ 重新播放"; });
+    speedBtns.forEach(btn => btn.addEventListener("click", () => applyRate(btn.dataset.rate)));
+
+    let savedRate = "1";
+    try { savedRate = localStorage.getItem(RATE_KEY) || "1"; } catch (_) {}
+    applyRate(savedRate);
+
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: "每日美股语音简报（2026-12-31）",
+          artist: "美股与跨市场情报",
+          album: "07:00 JST 每日早报"
+        });
+        navigator.mediaSession.setActionHandler("play", () => audio.play());
+        navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+        navigator.mediaSession.setActionHandler("seekbackward", () => skip(-15));
+        navigator.mediaSession.setActionHandler("seekforward", () => skip(15));
+      } catch (_) {}
+    }
+  </script>
+</body>
+</html>
