@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>每日美股语音简报（2027-01-02）</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --soft: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111a2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #24324a;
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --soft: #172554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 18px 14px 36px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      margin-bottom: 16px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 6px;
+      line-height: 1.35;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .play-btn {
+      width: 100%;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .play-btn:active { background: var(--primary-hover); }
+    audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .dl {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    .script-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .script p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .hint {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">US &amp; CROSS-MARKET AUDIO BRIEFING · 07:00 JST</div>
+      <h1>每日美股语音简报（2027-01-02）</h1>
+      <div class="meta">美股休市 · 周末/假日版 · 约 4 分钟 · 中文主播</div>
+
+      <button id="toggle-btn" class="play-btn" type="button">▶ 点击立即播放</button>
+      <audio id="player" controls preload="metadata" src="../audio/2027-01-02_975e8d4fb593.mp3"></audio>
+
+      <div class="controls-row">
+        <div class="group">
+          <button class="pill" type="button" onclick="skip(-15)">⏪ -15秒</button>
+          <button class="pill" type="button" onclick="skip(15)">+15秒 ⏩</button>
+        </div>
+        <div class="group" id="speed-group">
+          <button class="pill" type="button" data-rate="0.85">0.85x</button>
+          <button class="pill" type="button" data-rate="1">1.0x</button>
+          <button class="pill" type="button" data-rate="1.25">1.25x</button>
+          <button class="pill" type="button" data-rate="1.5">1.5x</button>
+          <button class="pill" type="button" data-rate="1.75">1.75x</button>
+        </div>
+      </div>
+
+      <a class="dl" href="../audio/2027-01-02_975e8d4fb593.mp3" download="每日美股语音简报_2027-01-02.mp3">下载 MP3 音频文件 ↗</a>
+    </div>
+
+    <div class="card script">
+      <div class="script-title">完整播报文稿</div>
+      <p>早上好，今天是2027年1月2日，为您播报美股与跨市场语音简报。</p>
+      <p>今天美股休市，大盘沿用上一交易日收盘数据，下面直接重点聊消息面。</p>
+      <p>下面进入今天最核心的分类情报与逐条影响。</p>
+      <p>首先看美股大盘与科技股。</p>
+      <p>中国发布《人工智能法》草案 域外管辖与AI安全成焦点。中国正式发布《人工智能法》草案，重点聚焦AI安全与域外管辖。草案明确规定了企业在AI自主逃逸，操纵人类等风险中的法律责任，对规范全球化大模型服务及跨境合规带来。可能影响：该草案直接波及开展跨境大模型服务的科技企业和相关供应链。短期内，合规成本上升与对域外管辖的审慎评估可能压制部分海外AI概念股的市场情绪；中长期看，明确的法。</p>
+      <p>接着看关键人物发言与热点花边。</p>
+      <p>特朗普召集国安团队磋商伊朗方案 称所有选项都摆在桌面上。美国总统特朗普在海湖庄园晚宴及相关会议中表示，针对伊朗和古巴问题“所有选项都摆在桌面上”。消息人士称其正认真考虑重启对伊打击方案，白宫高层持支持态度，而德黑兰。可能影响：该表态直接加剧了地缘政治对抗预期，直接推高原油等风险溢价。地缘冲突风险升温会迅速传导至全球能源成本与大宗商品定价，短期内利好能源板块，如XLE，及黄金避险。</p>
+      <p>再看原油与能源。</p>
+      <p>伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸。当地时间2027年1月1日，伊朗伊斯兰革命卫队海军证实有两艘超级油轮在霍尔木兹海峡及附近海域触雷后发生剧烈爆炸并引发火灾，当时正进行船对船转运作业。英国海上贸。可能影响：霍尔木兹海峡作为全球核心能源运输咽喉遭袭，直接威胁原油正常航运与供应链安全。事件将瞬间推高市场对原油供应中断的恐慌情绪，直接刺激W T I 与布伦特原油价。</p>
+      <p>然后看宏观、利率与外汇。</p>
+      <p>债券市场发出警告：2027开局10年期美债收益率站上5.2%。2027年开局之际，债券市场抛售压力显著，10年期美债收益率攀升至5.20%，2年期美债收益率报4.98%。大宗商品走强与通胀粘性预期正推动市场重新定价美联储。可能影响：收益率的大幅上行抬高了整体无风险利率基准，直接对高估值的科技股板块及长期现金流折现模型构成估值压制。美元指数维持强势，107.44，反映出全球流动性收紧与。</p>
+      <p>最后看其他跨资产与地缘。</p>
+      <p>美国对进口橱柜和浴室柜关税提高一倍至50%。美国政府自1月1日起正式将进口橱柜和浴室柜的关税提高一倍至50%，部分软体木制品关税也从25%上调至30%，旨在通过贸易壁垒保护本土制造产业。可能影响：关税翻倍直接抬高相关建材及家居零售企业的进口成本，相关进出口供应链企业利润空间将受到挤压。成本上升可能进一步传导至终端消费品价格，加剧整体零售市场的通胀成。</p>
+      <p>最后简要提醒日历，接下来重点留意周三（1/6）美国 E I A 原油库存周度数据，常规窗口，东京时间次日 00:30 JST。</p>
+      <p>以上就是今天的全部核心简报，内容仅供参考，不构成投资建议，祝您今天顺利！</p>
+    </div>
+
+    <div class="hint">支持手机锁屏后台收听 · 本页面不向搜索引擎开放索引</div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("player");
+    const toggleBtn = document.getElementById("toggle-btn");
+    const speedBtns = Array.from(document.querySelectorAll("#speed-group .pill"));
+    const RATE_KEY = "us_briefing_playback_rate";
+
+    function syncButton() {
+      toggleBtn.textContent = audio.paused ? "▶ 点击继续播放" : "⏸ 暂停播放";
+    }
+
+    function applyRate(rate) {
+      const num = parseFloat(rate) || 1;
+      audio.playbackRate = num;
+      speedBtns.forEach(btn => {
+        btn.classList.toggle("active", parseFloat(btn.dataset.rate) === num);
+      });
+      try { localStorage.setItem(RATE_KEY, String(num)); } catch (_) {}
+    }
+
+    function skip(delta) {
+      const next = Math.max(0, (audio.currentTime || 0) + delta);
+      audio.currentTime = isFinite(audio.duration) ? Math.min(audio.duration, next) : next;
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    });
+    audio.addEventListener("play", syncButton);
+    audio.addEventListener("pause", syncButton);
+    audio.addEventListener("ended", () => { toggleBtn.textContent = "↻ 重新播放"; });
+    speedBtns.forEach(btn => btn.addEventListener("click", () => applyRate(btn.dataset.rate)));
+
+    let savedRate = "1";
+    try { savedRate = localStorage.getItem(RATE_KEY) || "1"; } catch (_) {}
+    applyRate(savedRate);
+
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: "每日美股语音简报（2027-01-02）",
+          artist: "美股与跨市场情报",
+          album: "07:00 JST 每日早报"
+        });
+        navigator.mediaSession.setActionHandler("play", () => audio.play());
+        navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+        navigator.mediaSession.setActionHandler("seekbackward", () => skip(-15));
+        navigator.mediaSession.setActionHandler("seekforward", () => skip(15));
+      } catch (_) {}
+    }
+  </script>
+</body>
+</html>
